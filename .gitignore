@@ -15,6 +15,12 @@ batch_results/
 *.json
 *.pdf
 
+# Large local-only directories (not pushed to GitHub)
+.pydeps/
+external_refs/
+results/
+plots/
+
 # Keep source code and job definitions tracked
 !jobs/
 !jobs/**/*.sh
@@ -22,3 +28,4 @@ batch_results/
 !scripts/
 !scripts/**/*.py
 
+.omx/
